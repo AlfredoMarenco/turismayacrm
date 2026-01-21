@@ -17,9 +17,27 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function(){
-    return redirect()->route('admin.index');
+
+Route::get('/nosotros', function () {
+    return view('landing.nosotros');
 });
+Route::get('/servicios', function () {
+    return view('landing.servicios');
+});
+Route::get('/aviso', function () {
+    return view('landing.aviso');
+});
+Route::get('/contacto', function () {
+    return view('landing.contacto');
+});
+
+
+Route::get('/', function(){
+    return view('landing.index');
+});
+Route::get('/admin', function(){
+    return redirect()->route('admin.index');
+})->middleware('auth');
 
 Route::get('/clientes', function () {
     return view('crm.clientes');
