@@ -144,7 +144,7 @@
             </a>
           </div>
           <div class="u-custom-menu u-nav-container">
-            <ul class="u-nav u-unstyled u-nav-1"><li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-custom-color-5 u-text-hover-custom-color-5" href="/" style="padding: 10px 20px;">INICIOs</a>
+            <ul class="u-nav u-unstyled u-nav-1"><li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-custom-color-5 u-text-hover-custom-color-5" href="/" style="padding: 10px 20px;">INICIO</a>
 </li><li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-custom-color-5 u-text-hover-custom-color-5" href="/nosotros" style="padding: 10px 20px;">NOSOTROS</a>
 </li><li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-custom-color-5 u-text-hover-custom-color-5" href="/servicios" style="padding: 10px 20px;">SERVICIOS</a>
 </li><li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-custom-color-5 u-text-hover-custom-color-5" href="/contacto" style="padding: 10px 20px;">CONTACTO</a>
