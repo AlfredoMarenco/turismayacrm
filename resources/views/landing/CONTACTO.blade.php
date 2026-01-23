@@ -150,7 +150,7 @@
             <div class="u-black u-container-style u-inner-container-layout u-opacity u-opacity-95 u-sidenav">
               <div class="u-inner-container-layout u-sidenav-overflow">
                 <div class="u-menu-close"></div>
-                <ul class="u-align-center u-nav u-popupmenu-items u-unstyled u-nav-2"><li class="u-nav-item"><a class="u-button-style u-nav-link" href="/">INICIOs</a>
+                <ul class="u-align-center u-nav u-popupmenu-items u-unstyled u-nav-2"><li class="u-nav-item"><a class="u-button-style u-nav-link" href="/">INICI</a>
 </li><li class="u-nav-item"><a class="u-button-style u-nav-link" href="/nosotros">NOSOTROS</a>
 </li><li class="u-nav-item"><a class="u-button-style u-nav-link" href="/servicios">SERVICIOS</a>
 </li><li class="u-nav-item"><a class="u-button-style u-nav-link" href="/contacto">CONTACTO</a>
