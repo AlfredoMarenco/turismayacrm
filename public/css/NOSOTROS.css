@@ -371,7 +371,7 @@
   --radius: 10px;
   height: auto;
   min-height: 171px;
-  background-image: url("images/tm21.png");
+  background-image: url("/img/images/tm21.png");
   margin: 56px auto 0;
 }
 
@@ -409,7 +409,7 @@
   --radius: 10px;
   height: auto;
   min-height: 161px;
-  background-image: url("images/tm31.png");
+  background-image: url("/img/images/tm31.png");
   margin: 9px auto 0;
 }
 
@@ -447,7 +447,7 @@
   --radius: 10px;
   height: auto;
   min-height: 155px;
-  background-image: url("images/tm71.png");
+  background-image: url("/img/images/tm71.png");
   margin: 1px auto 0;
 }
 
@@ -521,7 +521,7 @@
   --radius: 10px;
   height: auto;
   min-height: 125px;
-  background-image: url("images/tm111.png");
+  background-image: url("/img/images/tm111.png");
   margin: 8px auto 0;
 }
 
@@ -558,7 +558,7 @@
   --radius: 10px;
   height: auto;
   min-height: 135px;
-  background-image: url("images/tm52.png");
+  background-image: url("/img/images/tm52.png");
   margin: 48px 60px 0 auto;
 }
 
@@ -597,7 +597,7 @@
   --radius: 10px;
   height: auto;
   min-height: 131px;
-  background-image: url("images/tm61.png");
+  background-image: url("/img/images/tm61.png");
   margin: 30px 78px 0 68px;
 }
 
@@ -630,7 +630,7 @@
   --radius: 10px;
   height: auto;
   min-height: 120px;
-  background-image: url("images/tm81.png");
+  background-image: url("/img/images/tm81.png");
   margin: 36px auto 0;
 }
 

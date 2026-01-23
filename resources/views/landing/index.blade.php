@@ -173,7 +173,7 @@
       <img class="u-image u-image-contain u-image-default u-preserve-proportions u-image-1" src="/img/images/Modo_de_aislamiento.png" alt="" data-image-width="81" data-image-height="101">
       <h4 class="u-align-center u-custom-font u-font-montserrat u-text u-text-default-lg u-text-default-md u-text-default-sm u-text-default-xl u-text-1"> Más de <span style="font-weight: 700;" class="u-text-custom-color-3">55 años</span> de experiencia son un<br>recorrido que podemos contar en <span style="font-weight: 700;" class="u-text-custom-color-3">kilómetros</span>
       </h4>
-      <a href="/nosotros" data-page-id="66495687" class="u-border-1 u-border-custom-color-3 u-btn u-button-style u-custom-font u-font-montserrat u-hover-custom-color-3 u-none u-text-custom-color-3 u-text-hover-white u-btn-1" title="NOSOTROS">Conoce Más sobre nosotros </a>
+      <a href="/nosotros" data-page-id="66495687" class="u-border-1 u-border-custom-color-3 u-btn u-button-style u-custom-font u-font-montserrat u-hover-custom-color-3 u-none u-text-custom-color-3 u-text-hover-white u-btn-1" title="NOSOTROS" style="z-index: 9000;">Conoce Más sobre nosotros </a>
       <div class="u-container-style u-custom-color-3 u-expanded-width u-group u-group-1">
         <div class="u-container-layout u-container-layout-1">
           <h4 class="u-custom-font u-font-montserrat u-text u-text-default-lg u-text-default-md u-text-default-sm u-text-default-xl u-text-2"> ¡Descubre <span style="font-weight: 700;">Nuevos Caminos</span> Con Nosotros
@@ -182,7 +182,7 @@
             <br>Nos encargamos personalmente en el mantenimiento y cuidado de nuestros autobuses, como base fundamental de nuestra empresa lo que garantiza la seguridad de no tener contratiempos en el camino.<br>
             <br>De igual forma todos nuestros conductores han sido seleccionados mediante exámenes de confianza, con la finalidad de que puedan ofrecerles el mejor servicio que Usted se merece, un manejo técnico especializado y al mismo tiempo son expertos en el conocimiento nuestros caminos y carreteras.
           </p>
-          <a href="/contacto" class="u-border-2 u-border-white u-btn u-button-style u-hover-custom-color-3 u-none u-text-hover-white u-text-white u-btn-2">Contáctanos </a>
+          <a href="/contacto" class="u-border-2 u-border-white u-btn u-button-style u-hover-custom-color-3 u-none u-text-hover-white u-text-white u-btn-2" >Contáctanos </a>
         </div>
       </div>
       <img class="u-expanded-width u-image u-image-default u-image-2" src="/img/images/portada-turismayaaa.png" alt="" data-image-width="1709" data-image-height="650">
