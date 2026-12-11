@@ -5,6 +5,11 @@
 
     RewriteEngine On
 
+    # Landing estática 2026
+    RewriteRule ^aviso-de-privacidad/?$ aviso-de-privacidad.html [L]
+    RewriteRule ^aviso/?$ /aviso-de-privacidad [R=301,L]
+    RewriteRule ^(nosotros|servicios|contacto)/?$ / [R=301,L]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

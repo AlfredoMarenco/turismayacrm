@@ -1,0 +1,6 @@
+body{margin:0;background:#10295C}
+*{box-sizing:border-box}
+a{color:#247ABE}a:hover{color:#19408C}
+h1,h2{font-family:Montserrat,sans-serif;margin:0}
+p{margin:0}
+@media (max-width:760px){.legal-card{padding:28px 20px!important}.legal-h1{font-size:30px!important}}
